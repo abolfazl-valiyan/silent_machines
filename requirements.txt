@@ -1,0 +1,16 @@
+CTkMessagebox==2.7
+Pillow==12.3.0
+arabic-reshaper==3.0.1
+customtkinter==6.0.0
+firebase-admin==7.7.0
+geopy==2.5.0
+google-api-core==2.39.0
+google-cloud-firestore==2.32.0
+python-bidi==0.6.11
+python-dotenv==1.2.3
+pytz==2026.4
+requests==2.34.2
+setuptools<82
+timezonefinder==9.0.0
+ttkbootstrap==2.2.3
+win10toast==0.9
